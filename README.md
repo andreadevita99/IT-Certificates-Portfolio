@@ -1,6 +1,6 @@
 # 📜 IT Certificates Portfolio of Andrea De Vita 🎓
 
-A digital portfolio designed to collect, organize, and present my IT certifications.
+A digital portfolio designed to collect, organize, present and showcase my IT certifications.
 
 ## Author
 
