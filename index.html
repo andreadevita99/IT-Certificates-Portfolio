@@ -59,7 +59,7 @@
         font-family:
           "Inter",
           system-ui,
-          -apple-system,
+          -【entity-apple¦canonical_name=Apple】-system,
           sans-serif;
         background: var(--bg-page);
         color: var(--text-primary);
@@ -273,14 +273,40 @@
     <script>
       // Certificate data (ordered)
       const certificates = [
-        // --- DJI Certificates ---
+        // --- HackerRank Certificates ---
+        {
+          url: "https://raw.githubusercontent.com/andreadevita99/IT-Certificates-Portfolio/main/HackerRank-Python%28Basic%29Certificate.jpg",
+          name: "Python (Basic) - HackerRank",
+        },
+        {
+          url: "https://raw.githubusercontent.com/andreadevita99/IT-Certificates-Portfolio/main/HackerRank-CSS%28Basic%29Certificate.jpg",
+          name: "CSS (Basic) - HackerRank",
+        },
+        {
+          url: "https://raw.githubusercontent.com/andreadevita99/IT-Certificates-Portfolio/main/HackerRank-JavaScript%28Basic%29Certificate.jpg",
+          name: "JavaScript (Basic) - HackerRank",
+        },
+        {
+          url: "https://raw.githubusercontent.com/andreadevita99/IT-Certificates-Portfolio/main/HackerRank-JavaScript%28Intermediate%29Certificate.jpg",
+          name: "JavaScript (Intermediate) - HackerRank",
+        },
+        {
+          url: "https://raw.githubusercontent.com/andreadevita99/IT-Certificates-Portfolio/main/HackerRank-ProblemSolving%28Basic%29Certificate.jpg",
+          name: "Problem Solving (Basic) - HackerRank",
+        },
+        {
+          url: "https://raw.githubusercontent.com/andreadevita99/IT-Certificates-Portfolio/main/HackerRank-ProblemSolving%28Intermediate%29Certificate.jpg",
+          name: "Problem Solving (Intermediate) - HackerRank",
+        },
+
+        // --- 【entity-DJI¦canonical_name=DJI】 Certificates ---
         {
           url: "https://raw.githubusercontent.com/andreadevita99/IT-Certificates-Portfolio/main/1%20-%20Corso%20di%20Post-Produzione%20Video%20per%20Filmmakers%20DJI%20ARS.jpg",
-          name: "Corso di Post-Produzione Video per Filmmakers DJI ARS",
+          name: "Corso di Post-Produzione Video per Filmmakers 【entity-DJI¦canonical_name=DJI】 ARS",
         },
         {
           url: "https://raw.githubusercontent.com/andreadevita99/IT-Certificates-Portfolio/main/2%20-%20Corso%20di%20fotografia%20per%20filmmarkers%20DJI%20ARS.jpg",
-          name: "Corso di fotografia per Filmmakers DJI ARS",
+          name: "Corso di fotografia per Filmmakers 【entity-DJI¦canonical_name=DJI】 ARS",
         },
 
         // --- NEW: UAS A1-A3 Exam (jsDelivr) inserted before OPEN A1/A3 ---
@@ -289,7 +315,7 @@
           name: "Prova di esame UAS A1-A3",
         },
 
-        // --- Remaining DJI Certificates ---
+        // --- Remaining 【entity-DJI¦canonical_name=DJI】 Certificates ---
         {
           url: "https://raw.githubusercontent.com/andreadevita99/IT-Certificates-Portfolio/main/3%20-%20Corso%20di%20preparazione%20esame%20OPEN%20A1-A3.jpg",
           name: "Corso di preparazione esame OPEN A1/A3",
@@ -322,31 +348,31 @@
         },
         {
           url: "https://raw.githubusercontent.com/andreadevita99/IT-Certificates-Portfolio/main/5%20-%20Introduction%20to%20Cybersecurity%20-%20Cisco-1.jpg",
-          name: "Introduction to Cybersecurity - Cisco",
+          name: "Introduction to Cybersecurity - 【entity-Cisco¦canonical_name=Cisco】",
         },
         {
           url: "https://raw.githubusercontent.com/andreadevita99/IT-Certificates-Portfolio/main/6-Ethical-Hacker-Cisco-1.jpg",
-          name: "Ethical Hacker - Cisco",
+          name: "Ethical Hacker - 【entity-Cisco¦canonical_name=Cisco】",
         },
         {
           url: "https://raw.githubusercontent.com/andreadevita99/IT-Certificates-Portfolio/main/7-Python-Essentials1-Cisco-1.jpg",
-          name: "Python Essentials 1 - Cisco",
+          name: "Python Essentials 1 - 【entity-Cisco¦canonical_name=Cisco】",
         },
         {
           url: "https://raw.githubusercontent.com/andreadevita99/IT-Certificates-Portfolio/main/8-Introduction-to-IoT-Cisco-1.jpg",
-          name: "Introduction to IoT - Cisco",
+          name: "Introduction to IoT - 【entity-Cisco¦canonical_name=Cisco】",
         },
         {
           url: "https://raw.githubusercontent.com/andreadevita99/IT-Certificates-Portfolio/main/9%20-%20English%20for%20IT%201%20-%20Cisco-1.jpg",
-          name: "English for IT 1 - Cisco",
+          name: "English for IT 1 - 【entity-Cisco¦canonical_name=Cisco】",
         },
         {
           url: "https://raw.githubusercontent.com/andreadevita99/IT-Certificates-Portfolio/main/10%20-%20Computer%20Hardware%20Basics%20-%20Cisco-1.jpg",
-          name: "Computer Hardware Basics - Cisco",
+          name: "Computer Hardware Basics - 【entity-Cisco¦canonical_name=Cisco】",
         },
         {
           url: "https://raw.githubusercontent.com/andreadevita99/IT-Certificates-Portfolio/main/11-Operating-Systems-Basics-Cisco-1.jpg",
-          name: "Operating Systems Basics - Cisco",
+          name: "Operating Systems Basics - 【entity-Cisco¦canonical_name=Cisco】",
         },
         {
           url: "https://raw.githubusercontent.com/andreadevita99/IT-Certificates-Portfolio/main/12%20-%20Talentform%20SPA%20-%20Corso%20Sistemista%20Informatico%20-%20Archimede-1.jpg",
@@ -409,7 +435,7 @@
 
       // --- Gallery Construction ---
       const fallbackImage =
-        "data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='240'%3E%3Crect width='320' height='240' fill='%23eee'/%3E%3Ctext x='50%' y='50%' font-family='Arial' font-size='14' fill='%23f00' text-anchor='middle'%3EImage Not Found%3C/text%3E%3C/svg%3E";
+        "data:image/svg+xml;charset=UTF-8,[STRIPPED];
 
       function buildGallery() {
         certificates.forEach((cert) => {
